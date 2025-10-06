@@ -1,0 +1,316 @@
+/* 1. Design System & Variables */
+:root {
+    --background-color: #121212;
+    --accent-color: #66FCF1;
+    --text-color-primary: #FFFFFF;
+    --text-color-secondary: #EAEAEA;
+    --font-family: 'Inter', sans-serif;
+}
+
+/* 2. General Body & Typography */
+body {
+    background-color: var(--background-color);
+    color: var(--text-color-secondary);
+    font-family: var(--font-family);
+    font-size: 18px;
+    line-height: 1.6;
+    margin: 0;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+h1, h2, h3 {
+    color: var(--text-color-primary);
+    font-weight: 600; /* SemiBold */
+}
+
+h1 {
+    font-size: 64px;
+    font-weight: 700; /* Bold */
+}
+
+h2 {
+    font-size: 48px;
+}
+
+a {
+    color: var(--accent-color);
+    text-decoration: none;
+    transition: all 0.4s ease-in-out;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* 3. Layout & Structure */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 2rem;
+}
+
+section {
+    padding: 150px 0;
+    overflow: hidden;
+}
+
+/* 4. Header & Navigation */
+header {
+    position: fixed;
+    width: 100%;
+    top: 0;
+    left: 0;
+    z-index: 100;
+    background: rgba(18, 18, 18, 0.8);
+    backdrop-filter: blur(10px);
+}
+
+header nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.5rem 0;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--accent-color);
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 2.5rem;
+    margin: 0;
+}
+
+.nav-links a {
+    color: var(--text-color-primary);
+    font-weight: 600;
+}
+
+.nav-links a:hover {
+    color: var(--accent-color);
+    text-decoration: none;
+}
+
+.hamburger {
+    display: none; /* Hidden on desktop */
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+/* 5. CTA Button */
+.cta-button {
+    background-color: var(--accent-color);
+    color: var(--background-color);
+    padding: 1rem 2.5rem;
+    border-radius: 5px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    border: none;
+    cursor: pointer;
+    transition: all 0.4s ease-in-out;
+}
+
+.cta-button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 20px rgba(102, 252, 241, 0.2);
+}
+
+/* 6. Section-Specific Styles */
+
+/* Hero Section */
+#hero {
+    display: flex;
+    align-items: center;
+    min-height: 100vh;
+    padding-top: 100px; /* Offset for header */
+}
+
+.hero-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 4rem;
+}
+
+.hero-image-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero-image {
+    max-width: 100%;
+    height: auto;
+    border-radius: 15px;
+}
+
+.hero-text h1 {
+    margin-bottom: 1.5rem;
+}
+
+.hero-text p {
+    max-width: 500px;
+    margin-bottom: 2.5rem;
+}
+
+/* Problem Section */
+#problem {
+    text-align: center;
+}
+
+.problem-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 4rem;
+    margin-top: 80px;
+}
+
+.stat-item .stat-number {
+    font-size: 64px;
+    font-weight: 700;
+    color: var(--accent-color);
+}
+
+.stat-item .stat-unit {
+    font-size: 32px;
+    color: var(--accent-color);
+    margin-left: 0.5rem;
+}
+
+/* Solution Section */
+#solution {
+    text-align: center;
+}
+
+#solution p {
+    max-width: 700px;
+    margin: 40px auto 0 auto;
+    font-size: 24px;
+    line-height: 1.5;
+}
+
+/* How It Works Section */
+#how-it-works {
+    text-align: center;
+}
+
+.how-it-works-timeline {
+    margin-top: 80px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2rem;
+}
+
+.timeline-item {
+    max-width: 400px;
+}
+
+.timeline-icon {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    border: 2px solid var(--accent-color);
+    margin: 0 auto 1rem auto;
+}
+
+.timeline-connector {
+    width: 2px;
+    height: 80px;
+    background-color: var(--accent-color);
+    opacity: 0.3;
+}
+
+/* Team Section */
+#team {
+    background-color: #1A1A1A; /* Slightly lighter grey */
+}
+
+#team h2 {
+    text-align: center;
+}
+
+.team-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 4rem;
+    margin-top: 80px;
+    text-align: center;
+}
+
+.team-member img {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 1.5rem;
+}
+
+/* Waitlist Section */
+#waitlist {
+    text-align: center;
+}
+
+#waitlist-form {
+    margin-top: 40px;
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+}
+
+#waitlist-form input {
+    min-width: 350px;
+    padding: 1rem;
+    border: 1px solid var(--text-color-secondary);
+    background: transparent;
+    color: var(--text-color-primary);
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+#confirmation-message {
+    margin-top: 1.5rem;
+    color: var(--accent-color);
+    font-weight: 600;
+}
+
+/* Footer */
+footer {
+    padding: 3rem 0;
+    text-align: center;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* 7. Mobile Responsiveness */
+@media (max-width: 768px) {
+    h1 { font-size: 48px; }
+    h2 { font-size: 36px; }
+
+    .nav-links {
+        display: none; /* Hide on mobile */
+    }
+
+    .hamburger {
+        display: block; /* Show on mobile */
+    }
+
+    .hero-content, .problem-grid, .team-grid {
+        grid-template-columns: 1fr;
+    }
+
+    #hero {
+        text-align: center;
+    }
+
+    .hero-image-container {
+        order: -1; /* Move image above text on mobile */
+        margin-bottom: 2rem;
+    }
+}

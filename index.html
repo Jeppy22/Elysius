@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elysius | AI-Powered Sleep Modulation for PTSD and Burnout</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <nav class="container">
+            <div class="logo">Elysius</div>
+            <ul class="nav-links">
+                <li><a href="#problem">The Problem</a></li>
+                <li><a href="#solution">The Solution</a></li>
+                <li><a href="#how-it-works">How It Works</a></li>
+                <li><a href="#team">Our Team</a></li>
+            </ul>
+            <button class="hamburger" id="hamburger-menu" aria-label="Open navigation menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Section 1: Hero -->
+        <section id="hero">
+            <div class="hero-content container">
+                 <div class="hero-image-container">
+                     <img src="https://images.unsplash.com/photo-1593349480503-685d394a6f44?q=80&w=2574&auto=format&fit=crop" alt="Person wearing a futuristic headset, focused and calm." class="hero-image">
+                </div>
+                <div class="hero-text">
+                    <h1>The Headband That Restores Sleep.</h1>
+                    <p>Elysius uses AI and real-time brainwave analysis to stop trauma loops and help you wake with peace.</p>
+                    <a href="#waitlist" class="cta-button">Join the Waitlist</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 2: The Problem -->
+        <section id="problem" class="container">
+            <h2>The Cost of Broken Sleep.</h2>
+            <div class="problem-grid">
+                <div class="stat-item">
+                    <div class="stat-number" data-target="33">0</div>
+                    <p>1 in 3 U.S. adults don’t get enough sleep.</p>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number" data-target="9">0</div>
+                    <span class="stat-unit">Million</span>
+                    <p>people with PTSD suffer recurring nightmares.</p>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number" data-target="411">0</div>
+                    <span class="stat-unit">Billion</span>
+                    <p>lost annually in the U.S. economy from sleep deprivation.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 3: The Solution -->
+        <section id="solution" class="container">
+            <h2>Active Intervention, Not Passive Observation.</h2>
+            <p>While medications sedate and trackers merely observe, Elysius actively intervenes to restore your natural sleep cycle.</p>
+        </section>
+
+        <!-- Section 4: How It Works -->
+        <section id="how-it-works" class="container">
+            <h2>How the Elysius Headband Works.</h2>
+            <div class="how-it-works-timeline">
+                <div class="timeline-item">
+                    <div class="timeline-icon"></div>
+                    <h3>Monitor</h3>
+                    <p>The headband comfortably tracks real-time EEG brainwaves during sleep.</p>
+                </div>
+                <div class="timeline-connector"></div>
+                <div class="timeline-item">
+                    <div class="timeline-icon"></div>
+                    <h3>Analyze</h3>
+                    <p>Our AI instantly detects patterns of disruptive sleep, like trauma loops.</p>
+                </div>
+                <div class="timeline-connector"></div>
+                <div class="timeline-item">
+                    <div class="timeline-icon"></div>
+                    <h3>Modulate</h3>
+                    <p>The system gently intervenes to restore a healthy, natural sleep cycle.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 5: The Team -->
+        <section id="team">
+            <div class="container">
+                <h2>Meet the Team.</h2>
+                <div class="team-grid">
+                    <div class="team-member">
+                        <img src="https://i.pravatar.cc/300?u=christy" alt="Headshot of Christy Lam">
+                        <h3>Christy Lam</h3>
+                        <p>Computer Science (BS 2026)</p>
+                    </div>
+                    <div class="team-member">
+                        <img src="https://i.pravatar.cc/300?u=jeff" alt="Headshot of Jeff Madden">
+                        <h3>Jeff Madden</h3>
+                        <p>Biomedical Engineering (BS 2026)</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Waitlist Section -->
+        <section id="waitlist" class="container">
+            <h2>Join the Waitlist</h2>
+            <form id="waitlist-form">
+                <input type="email" id="email-input" placeholder="Enter your email address" required>
+                <button type_="submit" class="cta-button">Request Access</button>
+            </form>
+            <div id="confirmation-message" style="display: none;">Thank you for joining!</div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Elysius. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.4/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.4/ScrollTrigger.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
